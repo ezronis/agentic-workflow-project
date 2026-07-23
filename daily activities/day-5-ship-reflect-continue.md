@@ -6,6 +6,13 @@ Finish and polish what you built, share it, reflect on what you learned, and see
 
 There is nothing new to install today and no new loop to learn. Today is about landing the week.
 
+## Functional requirements for today
+
+- Finish any work that still needs to be merged or polished.
+- Make sure the app is live and that the Home and Product Listing work from the training week is working as expected.
+- Share what you built, reflect on what you learned, and note what was confusing or useful.
+- Leave the week with a clear next step for where the app could grow, including Product Detail and Cart as the natural next pieces.
+
 ## New Terms Today
 
 The last two are here, and today you only need to recognize them, not use them. Full definitions are in [GLOSSARY.md](GLOSSARY.md).
