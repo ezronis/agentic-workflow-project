@@ -6,6 +6,14 @@ Run the full component loop once, together: write a spec for the Home screen, re
 
 This loop is the center of the workflow. Everything else this week, the tools, the CLAUDE.md, and the plan, exists to make this loop work. Today we do it as a group. Tomorrow you will do it yourself.
 
+## Functional requirements for today
+
+- Build the Home screen as a single component using the agreed spec.
+- Make the home page the entry point for the app.
+- Show featured products from DummyJSON and include navigation to the product listing.
+- Make featured products link to their detail pages.
+- Follow the loop of spec, plan, approval, build, and review without skipping steps.
+
 ## New Terms Today
 
 Full definitions are in [GLOSSARY.md](GLOSSARY.md).

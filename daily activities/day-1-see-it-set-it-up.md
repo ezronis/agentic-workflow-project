@@ -6,6 +6,12 @@ Watch a short tour of a finished project built with the agentic workflow, then g
 
 By the end of today, you do not need to understand everything. You just need working tools and a sense of where the week is headed.
 
+## Functional requirements for today
+
+- Install and verify the required tools on your machine.
+- Make sure Node.js, Claude Desktop, Claude Code, GitHub, and Vercel are all ready to use.
+- Leave the day with a working setup so you can start the workflow on Day 2.
+
 ## New Terms Today
 
 You will hear these five words today. You do not need to memorize them. They will come up again this week, and the full definitions are in [GLOSSARY.md](GLOSSARY.md).

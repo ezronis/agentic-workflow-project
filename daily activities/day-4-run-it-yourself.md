@@ -6,6 +6,16 @@ Run the component loop yourself on the Product Listing. Use the same seven quest
 
 Yesterday you followed along. Today you drive, and instructors are in office-hours mode: nearby, ready when you need them. Needing help is expected. The goal is that you run the loop yourself.
 
+## Functional requirements for today
+
+- Build the Product Listing component on your own using the same loop from yesterday.
+- Show a browsable catalog of products from DummyJSON.
+- Make the catalog filterable by product category using DummyJSON's built-in categories.
+- Render each product card with an image, name, and price.
+- Include a loading state and a friendly error state if the fetch fails.
+- Make selecting a product lead to its detail page.
+- Open a pull request and get the work reviewed and deployed.
+
 ## New Terms Today
 
 Full definitions are in [GLOSSARY.md](GLOSSARY.md).

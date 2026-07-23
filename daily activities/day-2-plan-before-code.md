@@ -6,6 +6,14 @@ Write the two documents every agentic project starts with: your **CLAUDE.md** an
 
 By the end of today, you should have a clear plan and zero lines of application code. That is not a setback. It is the point of the workflow.
 
+## Functional requirements for today
+
+- Write a CLAUDE.md that names the stack, the rules, and what done means.
+- Define the constraints the agent must follow while building the app.
+- Create a simple component plan for the app flow from Home to Product Listing to Product Detail to Cart.
+- Prepare the project so tomorrow's build work can start from a clear plan.
+- Make sure the plan is based on the product requirements, including the Home and Product Listing scope for the training week.
+
 ## New Terms Today
 
 Full definitions are in [GLOSSARY.md](GLOSSARY.md).
