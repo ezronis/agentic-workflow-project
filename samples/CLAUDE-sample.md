@@ -1,7 +1,7 @@
 # Sample CLAUDE.md (Annotated)
 
 > **How to use this file:** This is a *reference for the shape* of a
-> good CLAUDE.md — not a file to copy. Yours will be worded
+> good CLAUDE.md - not a file to copy. Yours will be worded
 > differently, and that's correct. The `> Why this section exists`
 > notes are annotations for you; they wouldn't appear in a real
 > CLAUDE.md.
@@ -9,7 +9,7 @@
 ---
 
 ```markdown
-# CLAUDE.md — [Your Store Name]
+# CLAUDE.md - [Your Store Name]
 
 ## Project
 
@@ -22,12 +22,12 @@ details and manage a cart. Product data comes from DummyJSON only.
 > three sentences of context prevent a hundred wrong guesses.
 
 ```markdown
-## Tech Stack — exact, no substitutions
+## Tech Stack - exact, no substitutions
 
 - React + Vite, JavaScript (NOT TypeScript)
 - State management: Zustand (NEVER Redux, never Context-as-store)
-- Styling: Ply CSS (https://www.plycss.com/) — no other UI libraries
-- Data: DummyJSON API (https://dummyjson.com/) — the only data source
+- Styling: Ply CSS (https://www.plycss.com/) - no other UI libraries
+- Data: DummyJSON API (https://dummyjson.com/) - the only data source
 - Deployment: Vercel via GitHub integration
 ```
 
@@ -37,12 +37,12 @@ details and manage a cart. Product data comes from DummyJSON only.
 > load-bearing.
 
 ```markdown
-## Rules — what you must never do
+## Rules - what you must never do
 
 - Never install a library I haven't approved in the task
 - Never build more than the one component the task asks for
 - Never modify files outside the current task's scope
-- Never commit directly to main — all work happens on branches
+- Never commit directly to main - all work happens on branches
 ```
 
 > **Why this section exists:** Constraints are the most important
@@ -80,5 +80,5 @@ A task is complete only when:
 
 ## The test your own CLAUDE.md should pass
 
-Could a stranger — or an agent — read it and know your rules without
+Could a stranger - or an agent - read it and know your rules without
 asking you a single question? If yes, it's doing its job.
